@@ -1,0 +1,25 @@
+{
+  "name": "processador-de-arquivos",
+  "version": "1.0.0",
+  "description": "CLI em Node.js que processa arquivos em lote: estatísticas, hash e organização por extensão, usando os módulos fs, path e crypto.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "nodejs",
+    "cli",
+    "fs",
+    "streams",
+    "processamento-de-arquivos",
+    "hash"
+  ],
+  "author": "Gabriel Soares Parrião",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
